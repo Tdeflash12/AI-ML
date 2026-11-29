@@ -1,2 +1,2 @@
-# CNN datasets
-NeuralNetwork/CNN/data/*.tar.gz
+# Ignore CNN datasets
+NeuralNetwork/CNN/data/
