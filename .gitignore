@@ -1,2 +1,9 @@
 # Ignore CNN datasets
 NeuralNetwork/CNN/data/
+Project/loan_approval_data.csv
+Project/online_shoppers.csv
+Unsupervised/Anomaly Detection/thyroid_dataset.csv
+Project/novagen_dataset.csv
+decodedcosmos/
+DeepLearning/RNN/IMDB Dataset.csv
+.ipynb_checkpoints/s
