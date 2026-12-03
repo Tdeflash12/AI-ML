@@ -1,9 +1,17 @@
 # Ignore CNN datasets
 NeuralNetwork/CNN/data/
+
+# Ignore project datasets
 Project/loan_approval_data.csv
 Project/online_shoppers.csv
-Unsupervised/Anomaly Detection/thyroid_dataset.csv
 Project/novagen_dataset.csv
-decodedcosmos/
+
+# Ignore other datasets
+Unsupervised/Anomaly Detection/thyroid_dataset.csv
 DeepLearning/RNN/IMDB Dataset.csv
+
+# Ignore decoded files
+decodedcosmos/
+
+# Ignore all Jupyter Notebook checkpoints in every folder
 .ipynb_checkpoints/
